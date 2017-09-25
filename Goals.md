@@ -1,6 +1,7 @@
 **Group Goal:** Produce a website providing handwritten medical charts transcription services and medical data analysis.
 
-**Aaron:**
+**Aaron:** Acquire hands-on experiences with developing a machine-learning based computer vision software. Gain a thorough understanding of the development process, including the knowledge and skills required, relevant tools and infrastructure needed, competitive landscape, current stage of development of the industry, and future directions.
+
 
 **Evan:** Work in a technical environment and understand each component that is necessary to build a product from start to finish. 
 
