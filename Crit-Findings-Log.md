@@ -5,4 +5,8 @@
 - To further the point on specificty, if there is a way to presort the documents, we should pursue that option.
 - Ask ourselves: what is step 2? The crit advisors told us to assume the model's ceiling (e.g. 40% recall rate), and work from there.
 - Unlike many other HMW questions that the advisors saw, for our project, scale is not our friend. Focus on constraining problem to make it manageable.
-- Focus on steps after the algorithm: if our the model does well with task $X$, $Y$, and $Z$, then tailor our solution around those tasks.
+- Focus on steps after the algorithm: if our the model does well with task X, Y and Z, then tailor our solution around those tasks.
+
+# Crit #2 (10/24)
+
+# Crit #3 (11/7)
