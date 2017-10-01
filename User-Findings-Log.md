@@ -8,6 +8,11 @@ For our initial round of user findings, we are concerned with the use and import
 
 ### User 1: Madison, a researcher at a lab at a New York hospital
 
-### User 2:
+### User 2: Ziyang, an Attending Physician at the University of Pennsylvania Hospital
 
-### User 3:
+### User 3: Joshua, an Internal Medicine Resident at the University of Washington Boise Internal Medicine
+
+### User 4: Tetz, a Staff Physician at the University of Tokyo Hospital in Tokyo, Japan
+
+### User 5: Wei, a Staff Physician at the National University Hospital, Singapore
+
