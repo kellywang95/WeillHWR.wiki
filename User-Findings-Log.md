@@ -41,3 +41,11 @@ For our initial round of user findings, we are concerned with the use and import
 3. In the rare event of use handwriting, a nurse would enter my handwritten notes into the electronic system immediately.
 4. This question is almost not applicable to my hospital now. And the nurses working with me know my handwriting very well.
 
+### User 6: Nigel, an Anesthesia Medical Officer at the Singapore General Hospital in Singapore
+1. Nigel is an Anesthesia Medical Officer at the Singapore General Hospital in Singapore, he has been in this position for three years.
+2. On the anesthesia chart- preoperative assessment, instructions for inpatient cases, intra-operative vitals/ events/medications charting, post operative recovery room vitals/events/ medications charting
+3. Maybe 4-5? Depends on how many operations patient have in the future- will check old charts for the airway grading/ devices used, intra-op and post op events. But recovery room doctor/ nurse and ward nurse/ doctor will read
+4. Referrals from private Hospitals/ general practitioners if written in hand and cannot decipher. Otherwise the anesthesia chart is actually the only handwritten chart in hospital besides blood tubes. And we might phase it out soon to go electronic.
+
+
+
