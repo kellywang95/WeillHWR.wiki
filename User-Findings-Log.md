@@ -35,7 +35,7 @@ For our initial round of user findings, we are concerned with the use and import
 3. Myself, my assistant, and two to three of my students. 
 4. That rarely happens. Medical students in Japan are trained to write in a very specific way, both in style and in content, so physicians usually have no problem understanding each other's handwriting. Moreover, handwriting is usually only shared within a small circle of people (for example, within an office or lab), so we are all familiar with each other's handwriting. 
 
-### User 5: Wei, a Staff Physician at the National University Hospital, Singapore
+### User 5: Wei, a Staff Physician at the National University Hospital in Singapore
 1. Wei is a Staff Physician at the Pediatrics Department of the National University Hospital in Singapore. She has three years of experience working at this position. 
 2. I already hardly use handwriting professionally anymore. My hospital is the pioneering hospital in Singapore to adopt a new integrated EHR system that is literally making my working process paperless. However, in my department, nurses still use pen and paper to take notes occasionally because it's sometimes not convenient to carry a screen while handling very small children. Also some parents are wary of electronic devices near their babies, in those instances, we should use pen and paper instead.
 3. In the rare event of use handwriting, a nurse would enter my handwritten notes into the electronic system immediately.
