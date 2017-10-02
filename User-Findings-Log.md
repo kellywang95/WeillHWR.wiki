@@ -17,7 +17,7 @@ For our initial round of user findings, we are concerned with the use and import
 ### User 2: Ziyang, an Attending Physician at the University of Pennsylvania Hospital
 
 1. Ziyang is an Attending Physician at the Department of Cardiology of the University of Pennsylvania Hospital. He had five years of experience at this position.
-2. I usually handwrite personal notes before morning rounding to organize the information and instructions that I want to brief my students later.
+2. I usually handwrite personal notes before morning rounding to organize the information and instructions that I want to brief my students later. For most occasions, I and most of my colleagues use the software called "Dragon" to orally dictate the information. Oral dictation software is super common among physicians now.
 3. Around 5 people, mostly medical students, residents and interns in my team.
 4. Very occasionally, since important info are mostly entered into the EHR directly at UPenn nowadays.
 
