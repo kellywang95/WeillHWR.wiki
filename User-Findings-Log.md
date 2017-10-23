@@ -1,3 +1,18 @@
+## October 22, 2017 Findings
+
+Questions asked:
+1. What was your position in the hospital?
+2. When do you write things down on an average day in your position?
+3. Approximately how many people will read a given document you wrote?
+4. Have you seen or experienced any incidences due to poor handwriting in the hospital?
+
+### User 7: Justin, a researcher at the Department of Health in Washington DC
+1. Justin was recently tasked to travel to Africa to study the recent outbreak of ebola.
+2. His hesitation is understandable, but he wants to try and be as prepared as possible for when he goes out there.
+3. After exhausting an online search of research on ebola and it's progression, he decides to look at historical archives for more information. He wishes there was a way that he was able to go through decades and even centuries of written text to glean any bits of information about ebola.
+4. If he had this technology, he would be able to potentially track similar clinical presentations, and pick up a more thorough understanding about the disease, and what he could expect during his research. 
+
+
 ## October 1, 2017 Findings
 
 For our initial round of user findings, we are concerned with the use and importance of handwriting in modern hospital contexts. We asked our users the following questions:
