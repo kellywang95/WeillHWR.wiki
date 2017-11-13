@@ -16,3 +16,7 @@
 - The critters discussed the idea of "do things that won't scale"--i.e. forcing makeshift and temporary solutions to pain points to iterate quickly.
 
 ## Crit #3 (11/7)
+- Investigate what groups such as the United States Postal Service, United States Patent and Trademark Office or online pharmacies that process massive amounts of handwritten text data are doing.
+- Game-ifying the human transcription element (in a CAPTCHA-like logic) to help entice human actors to transcribe text that the algorithms cannot.
+- Ask ourselves whether we want to begin working from the data we have or from what the industry wants.
+- Follow what trends are in healthcare right now--personalization, data democratization etc.
